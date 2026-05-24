@@ -1,0 +1,57 @@
+{
+  "game_audio_requirements": {
+    "description": "Complete audio asset list for space shooter game",
+    "format": "MP3 or WAV files",
+    "assets": [
+      {
+        "filename": "background_music.mp3",
+        "description": "Main background music - looping space theme",
+        "duration": "2-3 minutes",
+        "volume": "0.3"
+      },
+      {
+        "filename": "player_shoot.wav",
+        "description": "Player bullet sound - short laser sound",
+        "duration": "0.2-0.5 seconds",
+        "volume": "0.5"
+      },
+      {
+        "filename": "enemy_shoot.wav", 
+        "description": "Enemy bullet sound - different from player",
+        "duration": "0.2-0.5 seconds",
+        "volume": "0.4"
+      },
+      {
+        "filename": "explosion_small.wav",
+        "description": "Small explosion for enemies",
+        "duration": "0.5-1 seconds",
+        "volume": "0.6"
+      },
+      {
+        "filename": "explosion_big.wav",
+        "description": "Big explosion for bosses",
+        "duration": "1-2 seconds", 
+        "volume": "0.8"
+      },
+      {
+        "filename": "powerup_collect.wav",
+        "description": "Power-up collection sound",
+        "duration": "0.3-0.7 seconds",
+        "volume": "0.5"
+      },
+      {
+        "filename": "boss_warning.wav",
+        "description": "Boss incoming warning sound",
+        "duration": "1-2 seconds",
+        "volume": "0.7"
+      },
+      {
+        "filename": "player_hit.wav",
+        "description": "Player taking damage sound",
+        "duration": "0.5-1 seconds",
+        "volume": "0.6"
+      }
+    ],
+    "placement": "Place all audio files in assets/ folder"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "new_game_assets": {
+    "description": "Additional assets for enhanced game features",
+    "background_requirement": "All assets must have transparent or white background",
+    
+    "fonts": [
+      {
+        "filename": "pixel_font.ttf",
+        "description": "Pixel/retro style font for game UI",
+        "alternative_fonts": [
+          "Press Start 2P",
+          "VT323",
+          "Orbitron",
+          "Audiowide"
+        ],
+        "download_source": "Google Fonts (https://fonts.google.com/)",
+        "usage": "For all game text including score, lives, menus",
+        "note": "If using Google Fonts, add to index.html: <link href='https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap' rel='stylesheet'>"
+      }
+    ],
+    
+    "laser_effects": [
+      {
+        "filename": "laser_warning_vertical.png",
+        "size": "20x60",
+        "description": "Vertical laser warning indicator - glowing red dot",
+        "ai_prompt": {
+          "prompt": "Glowing red circular warning indicator with pulsing energy effect. Bright red core with darker red outer glow. Sci-fi warning light design. Transparent white background.",
+          "style": "pixel art, sci-fi, warning indicator",
+          "colors": ["bright red", "dark red", "orange glow"],
+          "requirements": ["20x20", "transparent background", "glowing effect", "circular"]
+        }
+      },
+      {
+        "filename": "laser_warning_horizontal.png",
+        "size": "60x20",
+        "description": "Horizontal laser warning indicator - glowing red dot",
+        "ai_prompt": {
+          "prompt": "Glowing red circular warning indicator with pulsing energy effect. Bright red core with darker red outer glow. Sci-fi warning light design. Transparent white background.",
+          "style": "pixel art, sci-fi, warning indicator",
+          "colors": ["bright red", "dark red", "orange glow"],
+          "requirements": ["20x20", "transparent background", "glowing effect", "circular"]
+        }
+      },
+      {
+        "filename": "laser_beam_vertical.png",
+        "size": "40x720",
+        "description": "Vertical laser beam - red energy beam",
+        "ai_prompt": {
+          "prompt": "Vertical red energy laser beam with bright white core and red outer glow. Intense sci-fi weapon beam with particle effects on edges. Seamless vertical pattern. Transparent white background.",
+          "style": "pixel art, energy beam, sci-fi weapon",
+          "colors": ["bright red", "white core", "orange particles"],
+          "requirements": ["40x720", "transparent background", "vertical beam", "glowing edges"]
+        }
+      },
+      {
+        "filename": "laser_beam_horizontal.png",
+        "size": "1280x40",
+        "description": "Horizontal laser beam - red energy beam",
+        "ai_prompt": {
+          "prompt": "Horizontal red energy laser beam with bright white core and red outer glow. Intense sci-fi weapon beam with particle effects on edges. Seamless horizontal pattern. Transparent white background.",
+          "style": "pixel art, energy beam, sci-fi weapon",
+          "colors": ["bright red", "white core", "orange particles"],
+          "requirements": ["1280x40", "transparent background", "horizontal beam", "glowing edges"]
+        }
+      },
+      {
+        "filename": "laser_charge_effect.png",
+        "size": "64x64",
+        "description": "Laser charging effect animation frame",
+        "ai_prompt": {
+          "prompt": "Circular energy charging effect with red and orange electricity sparks. Glowing core with energy particles swirling around. Sci-fi power-up charging animation. Transparent white background.",
+          "style": "pixel art, energy effect, charging",
+          "colors": ["red", "orange", "yellow", "white sparks"],
+          "requirements": ["64x64", "transparent background", "circular", "energy particles"]
+        }
+      }
+    ],
+    
+    "ui_enhancements": [
+      {
+        "filename": "health_icon.png",
+        "size": "32x32",
+        "description": "Heart icon for lives display",
+        "ai_prompt": {
+          "prompt": "Pixel art heart icon in red with white highlight. Classic video game health heart with slight glow effect. Simple and clear design. Transparent white background.",
+          "style": "pixel art, game UI, health icon",
+          "colors": ["red", "dark red", "white highlight"],
+          "requirements": ["32x32", "transparent background", "heart shape", "pixel style"]
+        }
+      },
+      {
+        "filename": "score_icon.png",
+        "size": "32x32",
+        "description": "Star icon for score display",
+        "ai_prompt": {
+          "prompt": "Pixel art golden star icon with sparkle effect. Shiny yellow and gold colors with white highlights. Classic game score star. Transparent white background.",
+          "style": "pixel art, game UI, score icon",
+          "colors": ["gold", "yellow", "white sparkles"],
+          "requirements": ["32x32", "transparent background", "star shape", "shiny effect"]
+        }
+      },
+      {
+        "filename": "wave_icon.png",
+        "size": "32x32",
+        "description": "Wave/level indicator icon",
+        "ai_prompt": {
+          "prompt": "Pixel art circular badge with wave pattern or number symbol. Green and cyan colors with tech design. Level indicator badge. Transparent white background.",
+          "style": "pixel art, game UI, badge",
+          "colors": ["green", "cyan", "white"],
+          "requirements": ["32x32", "transparent background", "circular badge", "tech style"]
+        }
+      },
+      {
+        "filename": "button_background.png",
+        "size": "400x80",
+        "description": "Button background for menu",
+        "ai_prompt": {
+          "prompt": "Pixel art button background with metallic sci-fi design. Dark blue and cyan tech panel with glowing edges. Futuristic game button. Transparent white background where no button exists.",
+          "style": "pixel art, UI button, sci-fi",
+          "colors": ["dark blue", "cyan glow", "metallic gray"],
+          "requirements": ["400x80", "semi-transparent", "button shape", "glowing edges"]
+        }
+      }
+    ],
+    
+    "particle_effects": [
+      {
+        "filename": "spark_particle.png",
+        "size": "8x8",
+        "description": "Small spark particle for effects",
+        "ai_prompt": {
+          "prompt": "Tiny glowing spark particle in yellow-white color. Single pixel art particle with slight glow. For explosion and impact effects. Transparent white background.",
+          "style": "pixel art, particle effect",
+          "colors": ["yellow", "white", "orange"],
+          "requirements": ["8x8", "transparent background", "single particle", "glowing"]
+        }
+      },
+      {
+        "filename": "smoke_particle.png",
+        "size": "16x16",
+        "description": "Smoke particle for explosions",
+        "ai_prompt": {
+          "prompt": "Small gray smoke puff particle. Soft cloudy texture with darker center fading to lighter edges. For explosion smoke trails. Transparent white background.",
+          "style": "pixel art, smoke effect",
+          "colors": ["gray", "dark gray", "light gray"],
+          "requirements": ["16x16", "transparent background", "cloud shape", "soft edges"]
+        }
+      },
+      {
+        "filename": "energy_particle.png",
+        "size": "12x12",
+        "description": "Energy particle for power-ups",
+        "ai_prompt": {
+          "prompt": "Glowing energy particle in cyan-blue color. Bright core with energy glow. For power-up collection effects. Transparent white background.",
+          "style": "pixel art, energy effect",
+          "colors": ["cyan", "blue", "white core"],
+          "requirements": ["12x12", "transparent background", "glowing", "energy effect"]
+        }
+      }
+    ],
+    
+    "background_elements": [
+      {
+        "filename": "star_small.png",
+        "size": "4x4",
+        "description": "Small twinkling star",
+        "ai_prompt": {
+          "prompt": "Tiny white pixel star with slight glow. Simple 4-pixel cross or diamond shape. For background star field. Transparent background.",
+          "style": "pixel art, space element",
+          "colors": ["white", "light blue"],
+          "requirements": ["4x4", "transparent background", "star shape", "minimal"]
+        }
+      },
+      {
+        "filename": "star_medium.png",
+        "size": "8x8",
+        "description": "Medium twinkling star",
+        "ai_prompt": {
+          "prompt": "Small white pixel star with glow effect. Cross or plus shape with slight sparkle. For background star field. Transparent background.",
+          "style": "pixel art, space element",
+          "colors": ["white", "light blue", "yellow tint"],
+          "requirements": ["8x8", "transparent background", "star shape", "glowing"]
+        }
+      },
+      {
+        "filename": "nebula_cloud.png",
+        "size": "256x256",
+        "description": "Nebula cloud for background variety",
+        "ai_prompt": {
+          "prompt": "Colorful space nebula cloud with purple, blue and pink colors. Soft cloudy cosmic gas with stars scattered throughout. Semi-transparent for background layering. Transparent white background.",
+          "style": "pixel art, space background",
+          "colors": ["purple", "blue", "pink", "dark space"],
+          "requirements": ["256x256", "semi-transparent", "cloud shape", "cosmic theme"]
+        }
+      }
+    ],
+    
+    "technical_specifications": {
+      "format": "PNG with transparency",
+      "color_depth": "32-bit RGBA",
+      "compression": "Lossless",
+      "naming_convention": "lowercase_with_underscores.png",
+      "background": "Transparent or white where specified"
+    },
+    
+    "font_implementation": {
+      "method_1_google_fonts": {
+        "step_1": "Add to index.html head section",
+        "code": "<link href='https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap' rel='stylesheet'>",
+        "step_2": "Use in Phaser text style",
+        "example": "{ fontFamily: 'Press Start 2P', fontSize: '32px', fill: '#fff' }"
+      },
+      "method_2_local_font": {
+        "step_1": "Place .ttf file in assets/ folder",
+        "step_2": "Add CSS in index.html",
+        "code": "@font-face { font-family: 'PixelFont'; src: url('assets/pixel_font.ttf'); }",
+        "step_3": "Use in Phaser",
+        "example": "{ fontFamily: 'PixelFont', fontSize: '32px', fill: '#fff' }"
+      }
+    },
+    
+    "usage_instructions": {
+      "ai_generation": "Use the provided prompts with AI image generators",
+      "post_processing": "Ensure transparent backgrounds and correct dimensions",
+      "file_placement": "Place all files in assets/ folder",
+      "testing": "Test each asset in-game for proper scaling and transparency"
+    }
+  }
+}

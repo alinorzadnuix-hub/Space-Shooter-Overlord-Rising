@@ -1,0 +1,197 @@
+{
+  "game_art_requirements": {
+    "description": "Complete art asset list for space shooter game with JSON prompts for AI generation",
+    "background_requirement": "All assets must have transparent or white background",
+    "assets": [
+      {
+        "filename": "space_background.png",
+        "size": "1280x720",
+        "description": "Scrolling space background",
+        "ai_prompt": {
+          "prompt": "Deep space background with distant stars, nebula clouds, and cosmic dust. Dark blue and purple gradient with twinkling stars scattered throughout. Seamless tileable pattern for horizontal scrolling. White/transparent background where no space elements exist.",
+          "style": "digital art, space theme, cosmic",
+          "colors": ["dark blue", "purple", "black", "white stars"],
+          "requirements": ["tileable", "horizontal scroll", "1280x720", "transparent background"]
+        }
+      },
+      {
+        "filename": "player_ship.png",
+        "size": "176x96",
+        "description": "Player spaceship sprite sheet (3 frames)",
+        "ai_prompt": {
+          "prompt": "Futuristic blue and silver spaceship sprite sheet with 3 animation frames showing engine glow variations. Sleek design with wings and cockpit. Each frame 176x96 pixels arranged horizontally. White transparent background.",
+          "style": "pixel art, sci-fi, detailed",
+          "colors": ["blue", "silver", "white", "orange engine glow"],
+          "requirements": ["3 frames", "176x96 each", "sprite sheet", "transparent background", "engine animation"]
+        }
+      },
+      {
+        "filename": "enemy_basic.png",
+        "size": "32x32",
+        "description": "Basic red enemy ship",
+        "ai_prompt": {
+          "prompt": "Small aggressive red enemy spaceship, angular design with sharp edges and weapon ports. Menacing appearance with dark red and black details. Transparent white background.",
+          "style": "pixel art, aggressive, military",
+          "colors": ["red", "dark red", "black"],
+          "requirements": ["32x32", "transparent background", "enemy design"]
+        }
+      },
+      {
+        "filename": "boss1.png",
+        "size": "120x90",
+        "description": "Purple boss ship - basic",
+        "ai_prompt": {
+          "prompt": "Large purple boss spaceship with multiple weapon turrets and armor plating. Intimidating design with glowing purple energy cores. Detailed mechanical structure. Transparent white background.",
+          "style": "detailed pixel art, boss design",
+          "colors": ["purple", "dark purple", "metallic gray"],
+          "requirements": ["120x90", "transparent background", "boss appearance", "multiple weapons"]
+        }
+      },
+      {
+        "filename": "boss2.png",
+        "size": "140x100",
+        "description": "Orange boss ship - medium",
+        "ai_prompt": {
+          "prompt": "Massive orange and black boss battleship with heavy armor and multiple cannon arrays. Industrial military design with orange warning stripes. Transparent white background.",
+          "style": "detailed pixel art, military design",
+          "colors": ["orange", "black", "metallic gray"],
+          "requirements": ["140x100", "transparent background", "heavy armor", "multiple cannons"]
+        }
+      },
+      {
+        "filename": "boss3.png",
+        "size": "160x120",
+        "description": "Dark purple boss ship - advanced",
+        "ai_prompt": {
+          "prompt": "Enormous dark purple alien boss ship with organic-mechanical hybrid design. Glowing purple energy veins, multiple weapon pods, and intimidating alien architecture. Transparent white background.",
+          "style": "detailed pixel art, alien design",
+          "colors": ["dark purple", "purple glow", "black", "metallic"],
+          "requirements": ["160x120", "transparent background", "alien design", "energy effects"]
+        }
+      },
+      {
+        "filename": "bullet_player.png",
+        "size": "16x8",
+        "description": "Player bullet/laser",
+        "ai_prompt": {
+          "prompt": "Bright green energy laser bolt with glowing core and energy trail. Sleek projectile design with particle effects. Transparent white background.",
+          "style": "pixel art, energy effect",
+          "colors": ["bright green", "white core", "green glow"],
+          "requirements": ["16x8", "transparent background", "energy effect"]
+        }
+      },
+      {
+        "filename": "bullet_rapid.png",
+        "size": "20x8",
+        "description": "Rapid fire bullet",
+        "ai_prompt": {
+          "prompt": "Yellow-orange rapid fire energy bolt with intense glow and speed lines. More powerful looking than basic bullet. Transparent white background.",
+          "style": "pixel art, energy effect",
+          "colors": ["yellow", "orange", "white core"],
+          "requirements": ["20x8", "transparent background", "power-up effect"]
+        }
+      },
+      {
+        "filename": "bullet_enemy.png",
+        "size": "12x6",
+        "description": "Enemy bullet",
+        "ai_prompt": {
+          "prompt": "Red enemy plasma bolt with dark red core and crimson energy trail. Menacing projectile design. Transparent white background.",
+          "style": "pixel art, enemy weapon",
+          "colors": ["red", "dark red", "crimson"],
+          "requirements": ["12x6", "transparent background", "enemy design"]
+        }
+      },
+      {
+        "filename": "powerup_rapid.png",
+        "size": "32x32",
+        "description": "Rapid fire power-up",
+        "ai_prompt": {
+          "prompt": "Blue glowing power-up orb with rapid fire symbol (multiple arrows or bullets). Pulsing energy effect with blue particles. Transparent white background.",
+          "style": "pixel art, power-up design",
+          "colors": ["blue", "light blue", "white glow"],
+          "requirements": ["32x32", "transparent background", "power-up symbol", "glow effect"]
+        }
+      },
+      {
+        "filename": "powerup_shield.png",
+        "size": "32x32",
+        "description": "Shield power-up",
+        "ai_prompt": {
+          "prompt": "Cyan glowing power-up orb with shield symbol (protective barrier icon). Energy shield effect with cyan particles. Transparent white background.",
+          "style": "pixel art, power-up design",
+          "colors": ["cyan", "light blue", "white glow"],
+          "requirements": ["32x32", "transparent background", "shield symbol", "protective effect"]
+        }
+      },
+      {
+        "filename": "powerup_health.png",
+        "size": "32x32",
+        "description": "Health restoration power-up",
+        "ai_prompt": {
+          "prompt": "Green glowing power-up orb with health cross symbol. Healing energy effect with green particles and plus sign. Transparent white background.",
+          "style": "pixel art, power-up design",
+          "colors": ["green", "light green", "white glow"],
+          "requirements": ["32x32", "transparent background", "health cross", "healing effect"]
+        }
+      },
+      {
+        "filename": "explosion_small.png",
+        "size": "48x48",
+        "description": "Small explosion effect",
+        "ai_prompt": {
+          "prompt": "Small orange and yellow explosion with fire particles and smoke. Dynamic blast effect with bright center fading to darker edges. Transparent white background.",
+          "style": "pixel art, explosion effect",
+          "colors": ["orange", "yellow", "red", "white center"],
+          "requirements": ["48x48", "transparent background", "explosion effect"]
+        }
+      },
+      {
+        "filename": "explosion_large.png",
+        "size": "96x96",
+        "description": "Large explosion effect for bosses",
+        "ai_prompt": {
+          "prompt": "Large dramatic explosion with intense orange and white core, spreading fire and debris. Massive blast effect with particle trails. Transparent white background.",
+          "style": "pixel art, dramatic explosion",
+          "colors": ["orange", "white", "yellow", "red"],
+          "requirements": ["96x96", "transparent background", "boss explosion", "dramatic effect"]
+        }
+      },
+      {
+        "filename": "ui_background.png",
+        "size": "1280x150",
+        "description": "UI panel background",
+        "ai_prompt": {
+          "prompt": "Semi-transparent dark blue UI panel with subtle tech patterns and glowing edges. Futuristic HUD design with circuit-like details. Transparent white background where no UI elements exist.",
+          "style": "UI design, futuristic, tech",
+          "colors": ["dark blue", "cyan glow", "metallic gray"],
+          "requirements": ["1280x150", "semi-transparent", "HUD design", "tech patterns"]
+        }
+      },
+      {
+        "filename": "star_field.png",
+        "size": "64x64",
+        "description": "Tiling star pattern",
+        "ai_prompt": {
+          "prompt": "Seamless tileable pattern of small white and blue twinkling stars on transparent background. Various star sizes for depth. Perfect for parallax scrolling layers.",
+          "style": "pixel art, space theme",
+          "colors": ["white", "light blue", "tiny yellow"],
+          "requirements": ["64x64", "tileable", "transparent background", "various star sizes"]
+        }
+      }
+    ],
+    "technical_specifications": {
+      "format": "PNG with transparency",
+      "color_depth": "32-bit RGBA",
+      "compression": "Lossless",
+      "naming_convention": "lowercase_with_underscores.png",
+      "background": "Transparent or white where specified"
+    },
+    "usage_instructions": {
+      "ai_generation": "Use the provided prompts with AI image generators like DALL-E, Midjourney, or Stable Diffusion",
+      "post_processing": "Ensure transparent backgrounds and correct dimensions",
+      "file_placement": "Place all files in the assets/ folder of the game project",
+      "testing": "Test each asset in-game to ensure proper scaling and transparency"
+    }
+  }
+}
